@@ -1,0 +1,11 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "example_message": [
+    {
+      "match": {
+        "input=1": "Thing 1",
+        "input=2": "Thing 2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "paraglide-match-type-repro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "paraglide-js compile --project ./project.inlang --outdir ./src/paraglide"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@inlang/paraglide-js": "^2.15.2"
+  }
+}
